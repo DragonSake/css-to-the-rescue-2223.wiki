@@ -9,6 +9,8 @@
 
 ## Animatie met groepje
 
+***
+
 # Vrijdag 10 februari 2023
 
 ### Voor welke opdracht heb ik gekozen?
