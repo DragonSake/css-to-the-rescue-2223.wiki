@@ -11,7 +11,13 @@
 
 https://www.sinds1971.nl/cssvoordedames/8-animations.html
 
-### Animatie met groepje (mijn deel)
+### Animatie met groepje
+
+Mijn groepje
+
+https://codepen.io/laiba-choudhry/pen/eYjwNXB?editors=1100
+
+Mijn deel
 
 https://codepen.io/dragonsake/pen/vYawmob?editors=0110
 
