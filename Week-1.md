@@ -7,7 +7,13 @@
 
 # Donderdag 9 februari 2023
 
-## Animatie met groepje
+## Kennismakingsoefening
+
+https://www.sinds1971.nl/cssvoordedames/8-animations.html
+
+### Animatie met groepje (mijn deel)
+
+https://codepen.io/dragonsake/pen/vYawmob?editors=0110
 
 ***
 
