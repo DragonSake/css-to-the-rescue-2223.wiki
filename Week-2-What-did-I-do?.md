@@ -3,4 +3,4 @@
 
 ### Page tot nu toe
 
-![CssWeek2](https://user-images.githubusercontent.com/40611000/220661755-0dea680f-368a-4e19-987f-d815b9e56033.PNG)
+![CssWeek2](https://user-images.githubusercontent.com/40611000/220662130-55a225d5-a5d1-493f-ae23-40b2318482e3.PNG)
