@@ -6,5 +6,4 @@
 * [Week 2]()
 
 ## Feedback
-* [Week 1]()
 * [Week 2]()
