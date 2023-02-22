@@ -36,3 +36,10 @@ Vuurwerk
 1. Inspiratie zoeken
 2. Welke code heb ik daarvoor nodig?
 
+***
+
+### Bronnen
+* https://alvaromontoro.com/blog/68002/creating-a-firework-effect-with-css
+* https://codepen.io/hmaw/pen/qBEMLxV
+
+
