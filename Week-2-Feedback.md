@@ -1,6 +1,6 @@
 ### Feedback
 
-Je kan in plaats van
+Je kan in plaats van 2 aparte animations, een delay toevoegen aan de tweede animation.
 
 ```CSS
 @keyframes star1 {
