@@ -1,6 +1,11 @@
 # Woensdag 22 februari 2023
 
+![CSS wo22](https://user-images.githubusercontent.com/40611000/220945414-8c07b0eb-99f6-45c1-b1ab-611ade666f44.PNG)
+
+
 https://codepen.io/shooft/pen/oNPxEGp
+
+Knop
 
 # Donderdag 23 februari 2023
 
