@@ -22,18 +22,27 @@ color:red;
 
 Cascade, inheritance, specificity
 
+***
+
+Quiz
+
 https://codepen.io/shooft/pen/gOLpypR
 
-Verschil tussen nth of type en nth child
-type is type en child is gwn de tweede
-<ul>
- <li>
- <li>
+Verschil tussen nth of type(2) en nth child(2), type is type en child is gwn de tweede na de parent
 
-<ul>
- <p>
- <li>
+```HTML
+<section>
+   <h1>Hallo</h1>
+   <p>Hoi</p>
+   <p>Hey</p>    <!-- We want this one -->
+</section>
+```
 
+```CSS
+p:nth-child(2) { color: red; } /* Dit pakt Hoi */
+
+p:nth-of-type(2) { color: red; } /* Dit werkt */
+```
 
 Om en om rood
 li:nth-of-type(2n) {
