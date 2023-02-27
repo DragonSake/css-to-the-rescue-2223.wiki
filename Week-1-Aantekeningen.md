@@ -10,9 +10,17 @@ Handige links:
 
 ***
 
-Selector:h1
-Properties: color:red;
-Architectuur
+### Selector
+
+h1{}
+
+### Properties
+
+color:red;
+
+### Architectuur
+
+Cascade, inheritance, specificity
 
 https://codepen.io/shooft/pen/gOLpypR
 
