@@ -1,9 +1,8 @@
 ### Woensdag 8 februari 2023
 
-8/2/'23
+https://a.singlediv.com
 
-a.singlediv.com
-lynnandtonic.com
+https://lynnandtonic.com
 https://lynnandtonic.com/archive/
 
 Selector:h1
