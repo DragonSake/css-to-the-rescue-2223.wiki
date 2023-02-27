@@ -8,6 +8,8 @@ Handige links:
 
 * https://lynnandtonic.com/archive/
 
+***
+
 Selector:h1
 Properties: color:red;
 Architectuur
