@@ -17,3 +17,57 @@ Bronnen
 # Woensdag 15 februari 2023
 
 https://codepen.io/shooft/pen/zYJYmGJ
+
+Workshop interactie
+
+Vormen van interactie
+buttons
+links
+radiobuttons
+checkboxen
+
+buttons voor als je op de webite blijft
+link als je naar een andere website gaat
+
+:active
+als er iets actief is
+
+:focus
+daar kan je mee interacteren
+voor screenreaders
+
+:hover
+als je met je muis eroverheen gaat
+kan niet echt met touch device
+
+:checked
+als er iets gecheckt is, voor checkboxen
+
+:focus-visible
+als je daadwerkelijk tabs
+
+:focus-within
+parent selector
+
+:indeterminate
+radiobutton als je nog geen keuze hebt gemaakt
+
+:target
+
+:valid
+werkt op input
+field kan dan een kleur krijgen
+
+body:has(checked) p
+
+<li><a href="#section 1">Sectie 1</a></li>
+
+<section id="section 1">Dit is section 1</section>
+
+html{
+scroll-behavior: smooth;
+
+section:target{
+
+<details>
+<summary>Lorem ipsum</summary<details>Hier komt de onderstaande tekst
