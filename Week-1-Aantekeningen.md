@@ -16,7 +16,7 @@ h1{}
 
 ### Properties
 
-color:red;
+color: red;
 
 ### Architectuur
 
