@@ -71,3 +71,16 @@ section:target{
 
 <details>
 <summary>Lorem ipsum</summary<details>Hier komt de onderstaande tekst
+
+### Workshop vormpjes maken
+
+vh viewheight
+dvh dynamic viewheight (voor mobile, geen rekening met de zoekbalk)
+
+width: grootte
+aspect-ratio: 1/1 (blokje) 2/1 (rechthoek)
+
+box-shadow: x y spread kleur;
+
+als je gebruik maakt van een clip path dan kan je geen box shadow gebuiken
+
