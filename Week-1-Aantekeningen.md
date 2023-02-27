@@ -1,8 +1,11 @@
 ### Woensdag 8 februari 2023
 
-https://a.singlediv.com
+Handige links:
 
-https://lynnandtonic.com
+* https://a.singlediv.com
+
+* https://lynnandtonic.com
+
 https://lynnandtonic.com/archive/
 
 Selector:h1
