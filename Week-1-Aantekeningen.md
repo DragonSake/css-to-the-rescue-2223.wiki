@@ -6,7 +6,7 @@ Handige links:
 
 * https://lynnandtonic.com
 
-https://lynnandtonic.com/archive/
+* https://lynnandtonic.com/archive/
 
 Selector:h1
 Properties: color:red;
