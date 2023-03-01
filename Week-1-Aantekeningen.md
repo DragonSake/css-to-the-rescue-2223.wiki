@@ -89,13 +89,13 @@ li:nth-of-type(even){
 
 ```CSS
 li:not(:first-child){
-  background-color:crimson;
+  background-color: crimson;
 }
 ```
 
 ```CSS
 li + li{
-  background-color:crimson;
+  background-color: crimson;
 }
 ```
 
@@ -103,7 +103,7 @@ of
 
 ```CSS
 * + li{
-  background-color:crimson;
+  background-color: crimson;
 }
 ```
 
@@ -111,7 +111,7 @@ of
 
 ```CSS
 li:is( *+ li){
-  background-color:crimson;
+  background-color: crimson;
 }
 ```
 
@@ -123,7 +123,7 @@ li:is( *+ li){
 
 ```CSS
 li:not(:last-child){
-  background-color:crimson;
+  background-color: crimson;
 }
 ```
 
@@ -131,58 +131,202 @@ of
 
 ```CSS
 li:has(+ li){
-  background-color:crimson;
+  background-color: crimson;
 }
 ```
 
 ***
 
-Eerste en laatste niet
+### 3C/9 Eerste en laatste niet
+
+![image](https://user-images.githubusercontent.com/40611000/222204193-7aa5e04c-e345-443a-832b-53c6646b4469.png)
+
+```CSS
 li + li:has(+ li){
+  background-color: crimson;
+}
+```
+
+of
+
+```CSS
+li ~ li:has(+ li){
+  background-color: crimson;
+}
+```
+
+of
+
+```CSS
+li:not(:last-child):not(:first-child){
+  background-color: crimson;
+}
+```
+
+of
+
+```CSS
+li + li:not(:last-child){
+  background-color: crimson;
+}
+```
+
+***
+
+### 4A/9 Elke 3e
+
+![image](https://user-images.githubusercontent.com/40611000/222205085-c1055ae3-d0ef-47b9-bace-6b77a60db5d8.png)
+
+```CSS
+li:nth-child(3n){
+  background-color: crimson;
+}
+```
+
+***
+
+### 4B/9 Elke 3 vanaf begin
+
+![image](https://user-images.githubusercontent.com/40611000/222205642-c19f95a4-2959-4efa-8cc1-03c58e45ff16.png)
+
+```CSS
+li:nth-child(3n - 2){
+  background-color: crimson;
+}
+```
+
+of
+
+```CSS
+li:nth-child(3n + 1){
+  background-color: crimson;
+}
+```
+
+***
+
+### 5/9 Eerste 3 niet daarna alles rood
+
+![image](https://user-images.githubusercontent.com/40611000/222206154-564a078a-c6a1-40cb-9e6f-476be5c93ea6.png)
+
+```CSS
+li:nth-child(n + 4){
+  background-color: crimson;
+}
+```
+
+of
+
+```CSS
+li:nth-child(3) ~ li{
+  background-color: crimson;
+}
+```
+
+***
+
+### 6/9 Eerste 5
+
+![image](https://user-images.githubusercontent.com/40611000/222207464-266be708-b341-47f3-89da-5375be99d67c.png)
+
+```CSS
+li:nth-child(-n + 5){
+  background-color: crimson;
+}
+```
+
+of
+
+```CSS
+li:nth-child(n + 6){
+  background-color: crimson;
+}
+```
+
+***
+
+### 6B/9 Vanaf de 10e
+
+![image](https://user-images.githubusercontent.com/40611000/222207725-1242248e-40de-4996-9c42-255617fa7992.png)
+
+```CSS
+li:nth-child(n + 10){
+  background-color: crimson;
+}
+```
+
+of
+
+```CSS
+li:nth-last-child(-n + 3){
+  background-color: crimson;
+}
+```
+
+***
+
+### 7/9 Eerste niet, 4 erna rood en dan de rest niet
+
+![image](https://user-images.githubusercontent.com/40611000/222208119-f6bd24ae-5818-4e61-ae5e-2a479cfa2cfd.png)
+
+```CSS
+li + li:nth-child(-n + 5){
   background-color:crimson;
 }
+```
 
-li ~ li:has(+ li) {
-  background-color:crimson;
+of
+
+```CSS
+li:nth-child(-n + 5):not(:first-child){
+  background-color: crimson;
 }
+```
 
-li:not(:last-child):not(:first-child) {
-  background-color:crimson;
+***
+
+### 8/9 Eerste en laatste rood
+
+![image](https://user-images.githubusercontent.com/40611000/222208788-1dec80df-895f-4e3e-877f-c9cacf311214.png)
+
+```CSS
+li:not(:nth-child(n+2):nth-last-child(n+2)){
+  background-color: crimson;
 }
+```
 
-Elke 3e
-li:nth-child(3n) {
-  background-color:crimson;
+of
+
+```CSS
+li:not(li + li:not(:last-child)){
+  background-color: crimson;
 }
+```
 
-li:nth-child(3n - 2)
+***
 
-li:nth-child(3n + 1)
+### 9/9 Wanneer de checkbox aanstaat (eerste en laatste rood)
 
-Eerste 3 niet daarna alles rood
-li:nth-child(n + 4)
+![image](https://user-images.githubusercontent.com/40611000/222210443-62c4a3c0-02a0-46c8-ab4c-81eab9180760.png)
 
-Eerste 5
-li:nth-child(-n + 5)
-
-li:nth-child(n + 6)
-
-Vanaf de 10e
-li:nth-child(n + 10)
-
-li:nth-last-child(-n + 3)
-
-Eerste niet, 4 erna rood en dan de rest niet
-li+li:nth-child(-n+5) {
-  background-color:crimson;
+```CSS
+form:has(input:checked) + ul > li:not(:nth-child(n+2):nth-last-child(n+2)){
+  background-color: crimson;
 }
+```
 
-Eerste en laatste rood
-li:not(:nth-child(n+2):nth-last-child(n+2)
+of
 
-li:not(li + li:not(:last-child))
+```CSS
+:has(:checked)+ul li:not(li+li:not(:last-child)){
+  background-color: crimson;
+}
+```
 
-Wanneer de checkbox aanstaat (eerste en laatste rood)
-form:has(input:checked) + ul > li:not(:nth-child(n+2):nth-last-child(n+2))
+of
 
-Wanneer de checkbox aanstaat (alles rood)
+```CSS
+:valid+ul li:not(li+li:not(:last-child)){
+  background-color: crimson;
+}
+```
