@@ -61,6 +61,8 @@ li:nth-of-type(2){
 }
 ```
 
+***
+
 ### 2/9 Om en om rood
 
 ![image](https://user-images.githubusercontent.com/40611000/222200731-a070f3a7-8a85-4ad9-9161-83198ee82341.png)
@@ -78,6 +80,8 @@ li:nth-of-type(even){
   background-color: crimson;
 }
 ```
+
+***
 
 ### 3A/9 Eerste niet selecteren (grijs)
 
@@ -111,6 +115,8 @@ li:is( *+ li){
 }
 ```
 
+***
+
 ### 3B/9 Laatste niet selecteren
 
 ![image](https://user-images.githubusercontent.com/40611000/222203663-36db75b5-68cf-46b0-98b2-2994a1d543a1.png)
@@ -128,6 +134,8 @@ li:has(+ li){
   background-color:crimson;
 }
 ```
+
+***
 
 Eerste en laatste niet
 li + li:has(+ li){
