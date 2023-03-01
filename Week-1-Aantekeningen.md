@@ -330,3 +330,11 @@ of
   background-color: crimson;
 }
 ```
+
+of
+
+```CSS
+:has(:checked) li:not(li + li:not(:last-child)){
+  background-color: crimson;
+}
+```
