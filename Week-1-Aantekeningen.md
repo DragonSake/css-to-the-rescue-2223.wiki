@@ -28,7 +28,7 @@ Quiz
 
 https://codepen.io/shooft/pen/gOLpypR
 
-Verschil tussen nth of type(2) en nth child(2), type is type en child is gwn de tweede na de parent
+Verschil tussen nth of type(2) en nth child(2), type is type en child is gwn de tweede element na de parent
 
 ```HTML
 <section>
