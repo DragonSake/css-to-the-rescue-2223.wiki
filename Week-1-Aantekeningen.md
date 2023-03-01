@@ -24,7 +24,7 @@ Cascade, inheritance, specificity
 
 ***
 
-Quiz
+### Quiz
 
 https://codepen.io/shooft/pen/gOLpypR
 
@@ -49,7 +49,7 @@ p:nth-of-type(2) { color: red; } /* Dit werkt */
 
 ```CSS
 li:nth-child(2){
-  background-color:crimson;
+  background-color: crimson;
 }
 ```
 
@@ -57,7 +57,7 @@ of
 
 ```CSS
 li:nth-of-type(2){
-  background-color:crimson;
+  background-color: crimson;
 }
 ```
 
@@ -66,16 +66,18 @@ li:nth-of-type(2){
 ![image](https://user-images.githubusercontent.com/40611000/222200731-a070f3a7-8a85-4ad9-9161-83198ee82341.png)
 
 ```CSS
-li:nth-of-type(2n) {
-  background-color:crimson;
+li:nth-of-type(2n){
+  background-color: crimson;
 }
 ```
 
 of
 
-li:nth-of-type(even) {
-  background-color:crimson;
+```CSS
+li:nth-of-type(even){
+  background-color: crimson;
 }
+```
 
 Eerste niet selecteren (grijs)
 li:not(:first-child) {
