@@ -79,17 +79,55 @@ li:nth-of-type(even){
 }
 ```
 
-Eerste niet selecteren (grijs)
-li:not(:first-child) {
+### 3A/9 Eerste niet selecteren (grijs)
+
+![image](https://user-images.githubusercontent.com/40611000/222201945-85d307bb-f8dd-48bf-8250-06f6d1fc025b.png)
+
+```CSS
+li:not(:first-child){
   background-color:crimson;
 }
+```
 
-li+li (elke li die na een li komt)
-
-Laatste niet selecteren
-li:not(:last-child) {
+```CSS
+li + li{
   background-color:crimson;
 }
+```
+
+of
+
+```CSS
+* + li{
+  background-color:crimson;
+}
+```
+
+of
+
+```CSS
+li:is( *+ li){
+  background-color:crimson;
+}
+```
+
+### 3B/9 Laatste niet selecteren
+
+![image](https://user-images.githubusercontent.com/40611000/222203663-36db75b5-68cf-46b0-98b2-2994a1d543a1.png)
+
+```CSS
+li:not(:last-child){
+  background-color:crimson;
+}
+```
+
+of
+
+```CSS
+li:has(+ li){
+  background-color:crimson;
+}
+```
 
 Eerste en laatste niet
 li + li:has(+ li){
