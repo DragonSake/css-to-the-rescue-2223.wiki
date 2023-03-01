@@ -43,11 +43,35 @@ p:nth-child(2) { color: red; } /* Dit pakt Hoi */
 
 p:nth-of-type(2) { color: red; } /* Dit werkt */
 ```
+### 1/9 2e li selecteren
 
-Om en om rood
+![image](https://user-images.githubusercontent.com/40611000/222200324-8bb08855-f82b-4745-940e-88a9174b3fab.png)
+
+```CSS
+li:nth-child(2){
+  background-color:crimson;
+}
+```
+
+of
+
+```CSS
+li:nth-of-type(2){
+  background-color:crimson;
+}
+```
+
+### 2/9 Om en om rood
+
+![image](https://user-images.githubusercontent.com/40611000/222200731-a070f3a7-8a85-4ad9-9161-83198ee82341.png)
+
+```CSS
 li:nth-of-type(2n) {
   background-color:crimson;
 }
+```
+
+of
 
 li:nth-of-type(even) {
   background-color:crimson;
