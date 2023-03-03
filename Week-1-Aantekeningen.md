@@ -93,6 +93,8 @@ li:not(:first-child){
 }
 ```
 
+of
+
 ```CSS
 li + li{
   background-color: crimson;
@@ -231,14 +233,6 @@ li:nth-child(3) ~ li{
 
 ```CSS
 li:nth-child(-n + 5){
-  background-color: crimson;
-}
-```
-
-of
-
-```CSS
-li:nth-child(n + 6){
   background-color: crimson;
 }
 ```
