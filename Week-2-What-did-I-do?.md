@@ -6,7 +6,9 @@ https://codepen.io/dragonsake/pen/OJoPqwZ
 
 ### Page tot nu toe
 
-Ik heb sterren gemaakt met aspect ratio (aspect-ratio: 1 en dit maakt een vierkant) en die een border radius gegeven om die rond te maken.
+De achtergrond heb ik gemaakt met een background-image gradient.
+
+De sterren heb ik gemaakt met aspect ratio (aspect-ratio: 1 en dit maakt een vierkant) en die een border radius gegeven om die rond te maken.
 
 Vervolgens heb ik een animatie toegevoegd die de stippen te laten verschijnen en verdwijnen. Die heb ik ook een transitie gegeven zodat het vloeiend is.
 
