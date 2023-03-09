@@ -8,17 +8,21 @@
 
 * Je kan tekst vervangen als je de website gaat printen.
 
-Bronnen
+***
+
+### Bronnen
 
 * https://alvaromontoro.com/blog/68002/creating-a-firework-effect-with-css
 
 * https://codepen.io/hmaw/pen/qBEMLxV
 
+***
+
 # Woensdag 15 februari 2023
 
 https://codepen.io/shooft/pen/zYJYmGJ
 
-Workshop interactie
+### Workshop interactie
 
 Vormen van interactie
 buttons
@@ -72,6 +76,8 @@ section:target{
 <details>
 <summary>Lorem ipsum</summary<details>Hier komt de onderstaande tekst
 
+***
+
 ### Workshop vormpjes maken
 
 vh viewheight
@@ -83,6 +89,8 @@ aspect-ratio: 1/1 (blokje) 2/1 (rechthoek)
 box-shadow: x y spread kleur;
 
 als je gebruik maakt van een clip path dan kan je geen box shadow gebuiken
+
+***
 
 # 16 februari
 
