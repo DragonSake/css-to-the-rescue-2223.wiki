@@ -15,11 +15,19 @@ https://codepen.io/shooft/pen/oNPxEGp
 
 # Donderdag 23 februari 2023
 
-Inspiratie gezocht naar een vuurwerkshow.
+### Inspiratie gezocht naar een vuurwerkshow
 
 https://www.istockphoto.com/nl/video/geanimeerde-video-van-een-eenvoudige-vuurwerkillustratie-gm1319198393-406121983
 
 https://codepen.io/MinzCode/pen/abmwmOG
+
+https://alvaromontoro.com/blog/68002/creating-a-firework-effect-with-css
+
+https://codepen.io/hmaw/pen/qBEMLxV
+
+### Hulp gekregen van Sanne
+
+https://codepen.io/shooft/pen/poObWxv
 
 ![Firework](https://user-images.githubusercontent.com/40611000/220932671-72663382-4107-41d5-a251-45fcb1f46fc1.PNG)
 
