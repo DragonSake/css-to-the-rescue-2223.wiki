@@ -26,13 +26,17 @@ Met daarin welke div en hoe ik die moet selecteren opgeschreven.
 
 Ik heb de vuurwerk van Codepen, in mijn website gezet.
 
-Vervolgens heb ik die gekopieerd en de lijnen veranderd in stippen.
+Vervolgens heb ik die gekopieerd, de lijnen veranderd in stippen en van kleur veranderd.
 
-Daarna heb ik deze vuurwerk gekopieerd en de lijn ervan verwijderd.
+Daarna heb ik deze vuurwerk gekopieerd, de lijn ervan verwijderd en de styling iets veranderd.
 
 Hierdoor heb ik 3 verschillende vuurwerken die zich afspelen als de checkbox gecheckt is.
 
 Dat doe je door op de "knop" te drukken.
+
+De website is te zien via deze link:
+
+https://dragonsake.github.io/css-to-the-rescue-2223/
 
 ![image](https://user-images.githubusercontent.com/40611000/224021722-dc26da10-2ec5-4eb0-9d0f-bc1c3f4d3c17.png)
 
