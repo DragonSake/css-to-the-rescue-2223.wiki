@@ -62,7 +62,9 @@ radiobutton als je nog geen keuze hebt gemaakt
 werkt op input
 field kan dan een kleur krijgen
 
+```CSS
 body:has(checked) p
+```
 
 ```HMTL
 <li><a href="#section 1">Sectie 1</a></li>
