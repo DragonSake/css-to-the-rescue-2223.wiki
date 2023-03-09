@@ -24,7 +24,9 @@ https://codepen.io/hmaw/pen/qBEMLxV
 
 ### Hulp gekregen van Sanne
 
-Ik wilde een animatie maken met boxshadow, maar het bleek dus lastig te animeren dus kon ik beter iets anders verzinnen.
+Ik wilde een animatie maken met een boxshadow en toen bedacht ik me dat alles in pixelart stijl moest zijn.
+
+Daarnaast bleek dat het lastig te animeren was en heb ik het idee van de pixel vuurpijl gedropt.
 
 Toen wist ik niet hoe ik moest beginnen en heb ik hulp gevraagd bij Sanne.
 
