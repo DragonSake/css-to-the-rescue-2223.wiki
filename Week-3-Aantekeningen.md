@@ -8,6 +8,7 @@ Gradient workshop
 Bij linear gradient, kan je de angle bepalen
 Als je met graden werkt is het graden, maar to left bottom gaat precies naar die plek.
 
+```CSS
 background-image:
 linear-gradient(
 45 deg, (to left, to bottom, deg)
@@ -50,6 +51,7 @@ from 45deg at 50% 50%,
 background-size:
 2em 2em;
 }
+```
 
 https://codepen.io/shooft/pen/oNPxEGp
 
