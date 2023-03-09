@@ -64,17 +64,23 @@ field kan dan een kleur krijgen
 
 body:has(checked) p
 
+```HMTL
 <li><a href="#section 1">Sectie 1</a></li>
 
 <section id="section 1">Dit is section 1</section>
+```
 
+```CSS
 html{
 scroll-behavior: smooth;
 
 section:target{
+```
 
+```CSS
 <details>
 <summary>Lorem ipsum</summary<details>Hier komt de onderstaande tekst
+```
 
 ***
 
