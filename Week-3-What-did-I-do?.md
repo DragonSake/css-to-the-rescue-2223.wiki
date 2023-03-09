@@ -22,6 +22,8 @@ https://alvaromontoro.com/blog/68002/creating-a-firework-effect-with-css
 
 https://codepen.io/hmaw/pen/qBEMLxV
 
+***
+
 ### Hulp gekregen van Sanne
 
 Ik wilde een animatie maken met een boxshadow en toen bedacht ik me dat alles in pixelart stijl moest zijn.
@@ -32,6 +34,8 @@ Toen wist ik niet hoe ik moest beginnen en heb ik hulp gevraagd bij Sanne.
 
 https://codepen.io/shooft/pen/poObWxv
 
+***
+
 ### Schets
 
 Ik heb een schets gemaakt hoe ik het er ongeveer uit wil laten zien en wat ik in mijn hoofd heb.
@@ -39,6 +43,8 @@ Ik heb een schets gemaakt hoe ik het er ongeveer uit wil laten zien en wat ik in
 Wat te behalen was, was nog te zien. 
 
 ![Firework](https://user-images.githubusercontent.com/40611000/220932671-72663382-4107-41d5-a251-45fcb1f46fc1.PNG)
+
+***
 
 # Vrijdag 24 februari 2023
 
