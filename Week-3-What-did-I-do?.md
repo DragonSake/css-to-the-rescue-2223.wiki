@@ -24,6 +24,10 @@ https://codepen.io/hmaw/pen/qBEMLxV
 
 ### Hulp gekregen van Sanne
 
+Ik wilde een animatie maken met boxshadow, maar het bleek dus lastig te animeren dus kon ik beter iets anders verzinnen.
+
+Toen wist ik niet hoe ik moest beginnen en heb ik hulp gevraagd bij Sanne.
+
 https://codepen.io/shooft/pen/poObWxv
 
 ![Firework](https://user-images.githubusercontent.com/40611000/220932671-72663382-4107-41d5-a251-45fcb1f46fc1.PNG)
