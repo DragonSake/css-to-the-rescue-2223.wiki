@@ -30,8 +30,16 @@ Toen wist ik niet hoe ik moest beginnen en heb ik hulp gevraagd bij Sanne.
 
 https://codepen.io/shooft/pen/poObWxv
 
+### Schets
+
+Ik heb een schets gemaakt hoe ik het er ongeveer uit wil laten zien en wat ik in mijn hoofd heb.
+
+Wat te behalen was, was nog te zien. 
+
 ![Firework](https://user-images.githubusercontent.com/40611000/220932671-72663382-4107-41d5-a251-45fcb1f46fc1.PNG)
 
 # Vrijdag 24 februari 2023
+
+### Bron van kleuren animeren
 
 https://www.w3schools.com/css/tryit.asp?filename=trycss3_animation1
