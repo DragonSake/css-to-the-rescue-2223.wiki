@@ -308,7 +308,7 @@ Dit kan je laten zien met JS
 
 Als je mensen een keuze wil geven
 
-```HMTL
+```HTML
 <dialog>
     <form method="dialog">
         <h1>Test</h1>
