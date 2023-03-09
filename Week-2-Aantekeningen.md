@@ -84,9 +84,9 @@ box-shadow: x y spread kleur;
 
 als je gebruik maakt van een clip path dan kan je geen box shadow gebuiken
 
-### 16 februari
+# 16 februari
 
-:has()
+### :has()
 
 <figure>
 	<img src= ""/>
