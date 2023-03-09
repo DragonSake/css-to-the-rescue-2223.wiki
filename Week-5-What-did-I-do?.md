@@ -24,6 +24,10 @@ Met daarin welke div en hoe ik die moet selecteren opgeschreven.
 
 ![Vuurwerk](https://user-images.githubusercontent.com/40611000/224021855-df2e2aa8-1e79-4b85-aa22-089560f31973.PNG)
 
+***
+
+### Code
+
 Ik heb de vuurwerk van Codepen, in mijn website gezet.
 
 Vervolgens heb ik die gekopieerd, de lijnen veranderd in stippen en van kleur veranderd.
@@ -33,6 +37,8 @@ Daarna heb ik deze vuurwerk gekopieerd, de lijn ervan verwijderd en de styling i
 Hierdoor heb ik 3 verschillende vuurwerken die zich afspelen als de checkbox gecheckt is.
 
 Dat doe je door op de "knop" te drukken.
+
+***
 
 De website is te zien via deze link:
 
