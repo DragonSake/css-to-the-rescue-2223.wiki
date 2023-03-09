@@ -8,9 +8,6 @@ Is de checkbox aangevinkt, dan moet er een animatie afspelen.
 
 ![CSS wo22 2](https://user-images.githubusercontent.com/40611000/220946277-72a2aaca-7f70-4ab0-a4b9-7cd8c6876089.PNG)
 
-
-https://codepen.io/shooft/pen/oNPxEGp
-
 ***
 
 # Donderdag 23 februari 2023
