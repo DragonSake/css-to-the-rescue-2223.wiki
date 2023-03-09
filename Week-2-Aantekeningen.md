@@ -88,6 +88,7 @@ als je gebruik maakt van een clip path dan kan je geen box shadow gebuiken
 
 ### :has()
 
+```HTML
 <figure>
 	<img src= ""/>
 </figure>
@@ -101,7 +102,9 @@ als je gebruik maakt van een clip path dan kan je geen box shadow gebuiken
 	<img src= ""/>
 	<figcaption><strong class="closed">gesloten</strong></figcaption>
 </figure>
+```
 
+```CSS
 figure:has(figcaption){
 padding 1em;
 background-color: #fff;
@@ -119,7 +122,9 @@ color: #666;
 figure:has(figcaption .closed) figcaption .closed{
 color: #c00;
 }
+```
 
+```HTML
 <section>
 <h1>Tekst 1</h1>
 <p>tekst 1<p>
@@ -136,7 +141,9 @@ color: #c00;
 <p><time datetime="2023-02-15">vandaag<time></p>
 <p>tekst 3<p>
 </section>
+```
 
+```CSS
 h1:has(+time){
 margin-bottom:0;
 }
@@ -148,3 +155,4 @@ margin-bottom:0;
 h1 + p:has(time){
 margin-top:0;
 }
+```
